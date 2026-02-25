@@ -41,23 +41,6 @@ StudyBuddy-AI uses Machine Learning and NLP techniques to:
 
 ---
 
- 📸 Demo
-![Text Summarization Demo](screenshots/summarization_demo.png.png)
-### Question Generation
-![Question Generation Demo](screenshots/question_generation_demo.png.png)
-
-
-
----
-
- 🧪 How to Run
-1. Clone the repo  
-   `git clone https://github.com/Yuvazyli/StudentAI-Assistant.git`
-2. Install requirements  
-   `pip install -r requirements.txt`
-3. Run notebooks from `notebooks/`
-
----
 
  🌱 Future Scope
 - PDF & DOC support
